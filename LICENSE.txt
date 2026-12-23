@@ -1,0 +1,17 @@
+Clingy - Free License
+Copyright (c) 2026 Rishabh Gupta. All rights reserved.
+
+You may:
+  - Use Clingy for free in personal and commercial projects.
+  - Use, sell and share anything you create with it (scenes, models, renders).
+  - Change the script for your own use or your studio's own use.
+
+You may not:
+  - Sell, re-upload, bundle or redistribute the script, whether changed or not.
+  - Present the script as your own work.
+
+To share Clingy, link to its official download page instead of the file.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY ARISING FROM THE USE OF THE SOFTWARE. Save your scene before use.
